@@ -31,6 +31,12 @@ Hi, I'm **Phuc Tran** 👋
 
 <div align="center">
 
+<a href="https://github.com/Nobita534/Traffic-Accident-DWH"><img src="https://img.shields.io/badge/Traffic_Accident_DWH-00FF41?style=for-the-badge&amp;logo=postgresql&amp;logoColor=0D1117" alt="Traffic Accident DWH — Data warehouse and analytics" /></a>
+<a href="https://github.com/Nobita534/CLoud-Analyst"><img src="https://img.shields.io/badge/Olist_Cloud_Analytics-00F0FF?style=for-the-badge&amp;logo=dbt&amp;logoColor=0D1117" alt="Olist Cloud Analytics — E-commerce and customer analytics" /></a>
+
+<p>🚦 Accident severity and risk analysis · 🛒 E-commerce performance and customer segmentation</p>
+
+
 <a href="https://github.com/Nobita534/HP_SNEAKERS_STORE"><img src="https://img.shields.io/badge/HP_Sneakers_Store-00F0FF?style=for-the-badge&amp;logo=php&amp;logoColor=0D1117" alt="HP Sneakers Store — Laravel e-commerce project" /></a>
 <a href="https://github.com/Nobita534/NT118.Q22-Group13-Back-end"><img src="https://img.shields.io/badge/TechByte_Backend-FF00E5?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="TechByte Backend — Laravel technology news REST API" /></a>
 
