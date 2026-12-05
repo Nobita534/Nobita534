@@ -21,6 +21,14 @@
 
 ## 🐱 About Me
 
+Hi, I'm **Phuc Tran** 👋
+
+- 🎓 Final-year Information Systems student at UIT – VNU HCMC.
+- 📊 Focused on Data Analytics and Analytics Engineering.
+- 🛠️ Working with SQL, Python, Power BI, and dbt.
+- 🔍 Interested in turning raw data into reliable models and useful insights.
+- 🌱 Currently improving my data modeling, analytics, and storytelling skills.
+
 <div align="center">
 
 <!---->
