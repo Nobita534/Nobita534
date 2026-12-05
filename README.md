@@ -6,7 +6,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&random=false&width=750&height=60&lines=Hi!+I'm+nobita534+%F0%9F%91%8B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&random=false&width=750&height=60&lines=Hi!%20I'm%20Phuc%20Tran%20%7C%20Nobita534;Data%20Analytics%20%2B%20Analytics%20Engineering;SQL%20%7C%20Python%20%7C%20Power%20BI%20%7C%20dbt" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -31,7 +31,10 @@ Hi, I'm **Phuc Tran** 👋
 
 <div align="center">
 
-<!---->
+<a href="https://github.com/Nobita534/Traffic-Accident-DWH"><img src="https://img.shields.io/badge/Traffic_Accident-DWH_%26_Analytics-0D1117?style=for-the-badge&amp;logo=postgresql&amp;logoColor=00F0FF&amp;labelColor=0D1117&amp;color=00F0FF" alt="Explore Traffic Accident DWH and Analytics" /></a>
+<a href="https://github.com/Nobita534/CLoud-Analyst"><img src="https://img.shields.io/badge/Olist-Cloud_Analytics-0D1117?style=for-the-badge&amp;logo=dbt&amp;logoColor=FF00E5&amp;labelColor=0D1117&amp;color=FF00E5" alt="Explore Olist Cloud Analytics" /></a>
+
+<p>🚦 Accident severity and risk analysis · 🛒 E-commerce performance and customer segmentation</p>
 
 </div>
 
@@ -39,33 +42,37 @@ Hi, I'm **Phuc Tran** 👋
 
 <div align="center">
 
-**🧠 Languages**
+<p><strong>🧠 Languages</strong></p>
 
-<img src="https://skillicons.dev/icons?i=py,c,java,js,html,css,r&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,r,php,js,html,css&amp;theme=dark" alt="Python, R, PHP, JavaScript, HTML and CSS" />
+<br/>
+<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&amp;logo=postgresql&amp;logoColor=00F0FF&amp;color=00F0FF" alt="SQL" />
 
-**🌐 Frameworks & Libraries**
+<p><strong>📊 Analytics &amp; Libraries</strong></p>
 
-<img src="https://skillicons.dev/icons?i=react,flask,django,nodejs,tailwind,bootstrap&theme=dark" />
+<em>From raw data to tested models, dashboards, and useful insights.</em>
+<br/><br/>
 
-<em>✏️ The tools you reach for, in a sentence.</em>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&amp;logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/DAX-00FF41?style=for-the-badge&amp;logoColor=black" alt="DAX" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&amp;logoColor=white" alt="Excel" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&amp;logoColor=white" alt="Matplotlib" />
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<p><strong>🗄️ Databases &amp; Development Tools</strong></p>
 
-**🗄️ Databases & DevOps**
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,linux,vscode,laravel&amp;theme=dark" alt="MySQL, PostgreSQL, Git, Linux, VS Code and Laravel" />
+<br/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&amp;logoColor=white" alt="SQL Server" />
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,linux,docker,vscode&theme=dark" />
+<p><strong>🧩 Analytics Engineering &amp; Cloud</strong></p>
 
-**🧩 DSA & Problem Solving**
-
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" />
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
-<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&amp;logo=dbt&amp;logoColor=white" alt="dbt Core" />
+<img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&amp;logoColor=white" alt="Azure Data Factory" />
+<img src="https://img.shields.io/badge/ADLS_Gen2-0089D6?style=for-the-badge&amp;logoColor=white" alt="Azure Data Lake Storage Gen2" />
+<img src="https://img.shields.io/badge/Dimensional_Modeling-0D1117?style=for-the-badge&amp;color=00F0FF" alt="Dimensional Modeling" />
+<img src="https://img.shields.io/badge/Data_Testing-0D1117?style=for-the-badge&amp;color=FF00E5" alt="Data Testing" />
 
 </div>
 
@@ -98,7 +105,7 @@ Hi, I'm **Phuc Tran** 👋
 
 <div align="center">
 
-<!---->
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Nobita534&amp;bg_color=0D1117&amp;color=C9D1D9&amp;title_color=00FF41&amp;line=00FF41&amp;point=FF00E5&amp;area=true&amp;hide_border=false&amp;custom_title=ACTIVITY%20LOG" alt="Nobita534 GitHub contribution activity over the last 31 days" width="100%" />
 
 </div>
 
@@ -121,24 +128,26 @@ Hi, I'm **Phuc Tran** 👋
 ## 🎯 `> cat current_quests.log`
 
 ```diff
-+ [ACTIVE]    🚀 Building: Data Science & ML Projects
-+ [ACTIVE]    📚 Learning: AI/ML, Deep Learning, React
-+ [ACTIVE]    💻 Grinding: DSA & Competitive Programming
-! [PENDING]   📊 Goal: Publish research in Data Science
-! [PENDING]   🌐 Shipping: Full-stack data-driven web apps
-- [LOCKED]    👑 Boss Fight: Land a dream role in Data Science / AI
++ [ACTIVE]    🚀 Building: Traffic Accident DWH & Olist Analytics
++ [ACTIVE]    📚 Learning: Advanced SQL, dbt & Dimensional Modeling
++ [ACTIVE]    📊 Practicing: Power BI, DAX & Data Storytelling
+! [PENDING]   🔍 Goal: Start my career in Data Analytics
+! [PENDING]   ☁️ Next Quest: Strengthen cloud data pipelines
+- [LOCKED]    👑 Boss Fight: Become a Senior Analytics Engineer
 ```
 
 <div align="center">
 
-| 🕹️ Stat | ▰▰▰▰▰▰▰▰▱▱ | Level |
+| 🕹️ Project Quest | Checkpoint | Status |
 |:--|:--|:--|
-| 🐍 Python | `████████░░` | **80%** |
-| 📊 Data Science | `███████░░░` | **70%** |
-| 🧠 AI / ML | `██████░░░░` | **60%** |
-| ⚛️ React | `██████░░░░` | **60%** |
-| 🏗️ DSA | `███████░░░` | **70%** |
-| ☕ Caffeine | `██████████` | **MAX** |
+| 🗄️ SQL & Data Modeling | `██████████` | **APPLIED** |
+| 🐍 Python Analytics | `██████████` | **APPLIED** |
+| 📊 Power BI Dashboards | `██████████` | **APPLIED** |
+| 🔧 dbt Models & Tests | `██████████` | **APPLIED** |
+| ☁️ Azure Data Pipelines | `██████████` | **APPLIED** |
+| 👑 Senior Analytics Engineer | `░░░░░░░░░░` | **NEXT QUEST** |
+
+<sub>Filled bars mark tools or methods used in projects, not proficiency percentages.</sub>
 
 </div>
 
@@ -159,9 +168,9 @@ Hi, I'm **Phuc Tran** 👋
 <div align="center">
 
 <a href="https://github.com/nobita534"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&color=00F0FF" /></a>
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41&color=00FF41" /></a>
-<a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&color=0A66C2" /></a>
-<a href="https://www.instagram.com/not_avi_20/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F&color=E4405F" /></a>
+<a href="https://github.com/Nobita534/Traffic-Accident-DWH"><img src="https://img.shields.io/badge/Traffic_Accident_DWH-0D1117?style=for-the-badge&amp;logo=postgresql&amp;logoColor=00FF41&amp;color=00FF41" alt="Traffic Accident DWH repository" /></a>
+<a href="https://github.com/Nobita534/CLoud-Analyst"><img src="https://img.shields.io/badge/Olist_Analytics-0D1117?style=for-the-badge&amp;logo=dbt&amp;logoColor=FF00E5&amp;color=FF00E5" alt="Olist Cloud Analytics repository" /></a>
+<!-- Add verified email and LinkedIn links here when available. -->
 
 <br/><br/>
 
